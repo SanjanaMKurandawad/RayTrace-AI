@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+temp_uploads/
+dataset/
+raw_solar_dataset/
